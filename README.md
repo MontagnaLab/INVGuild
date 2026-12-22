@@ -22,11 +22,11 @@ To ensure reliability:
 
 ## Database Contents
 
-* **964 taxonomic entries with trophic guild assignment**
+* **963 taxonomic entries with trophic guild assignment**
   * 649 species
   * 233 genera
   * 71 families
-  * 8 orders
+  * 7 orders
   * 3 classes
 
 * representatives of **21 invertebrate classes**, **74 orders**, **384 families**
